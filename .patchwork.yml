@@ -1,0 +1,5 @@
+# Patchwork security review settings
+fail_on: high
+budgets:
+  detector:
+    max_steps: 60
